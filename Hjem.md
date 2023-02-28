@@ -1,1 +1,1 @@
-Velkommen!
+Velkommen til min Wiki!
