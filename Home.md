@@ -1,4 +1,4 @@
 ---
 layout: forward
-target: (./Hjem)
+target: (./Hjem.md)
 ---
