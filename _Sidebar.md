@@ -1,4 +1,4 @@
-  * [Hjem](./Hjem)
+  * [Hjem](./Home)
   * [Utvikling og forvaltning](./Utvikling-og-forvaltning)
     * [Utviklingsmiljø](./Utviklingsmiljø)
     * [Deployment](./Deployment)
@@ -9,4 +9,3 @@
     * [Brukeradministrasjon](./Brukeradministrasjon)
     * [Maskinlæringsmodellen](./Maskinlæringsmodellen)
   * [Drift](./Drift)
-
