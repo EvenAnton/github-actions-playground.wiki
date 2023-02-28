@@ -1,4 +1,1 @@
----
-layout: forward
-target: (./Hjem.md)
----
+Velkommen!
