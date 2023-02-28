@@ -1,7 +1,6 @@
   * [Hjem](./Hjem)
 
-  ## Utvikling og forvaltning
-  * [Utvikling og forvaltning](./Utvikling-og-forvaltning)
+  ## [Utvikling og forvaltning](./Utvikling-og-forvaltning)
   * [Utviklingsmiljø](./Utviklingsmiljø)
   * [Deployment](./Deployment)
   * [Frontend](./Frontend)
