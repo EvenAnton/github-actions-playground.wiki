@@ -1,1 +1,4 @@
-Welcome to the github-actions-playground wiki!
+---
+layout: forward
+target: (./Hjem)
+---
